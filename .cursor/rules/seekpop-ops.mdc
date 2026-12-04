@@ -1,5 +1,5 @@
 ---
-description: SeeKPOP は Linear + git + Obsidian。PR は Ready。チャット報告は人が言わなくても書く。Obsidian は1日の終わりに許可後。公式判定は人。
+description: SeeKPOP は Linear + git + Obsidian。PR は Ready。チャット報告は人が言わなくても書く。Obsidian は作業ごとにすぐ書く。公式判定は人。
 alwaysApply: true
 ---
 
@@ -7,6 +7,6 @@ SeeKPOP の課題は Linear プロジェクト SeeKPOP。運用手順の正本�
 
 git は `main` から課題ごとにブランチを切る。名前は課題番号だけ（例: `mas-14`）。1課題1PR。PR は draft にしない。Ready で作る。作成は承認不要。Linear 課題の作成・更新・コメントも承認不要。切る前に聞かない。`subscribe_linear_issue` など購読ツールは呼ばない。`main` へのマージは人が手動で行い、エージェントはマージしない。
 
-チャット報告は人が「報告して」と言わなくても書く。マージ待ちにしない。単発改修は PR を出して実装が終わったとき。Obsidian はタスクごとには書かない。1日の終わりにパスと要約を出して許可を求め、OK のあと `/Users/masafumi/Documents/Obsidian Vault/SeeKPOP/報告/【MAS-n】種類-日付.md` にまとめる。書き方は同 vault の `置き方.md`。Linear にはパスだけ残す。Slack には送らない。
+チャット報告は人が「報告して」と言わなくても書く。マージ待ちにしない。単発改修は PR を出して実装が終わったとき。Obsidian の報告は作業が終わるたびに、許可を取らずに `/Users/masafumi/Documents/Obsidian Vault/SeeKPOP/報告/` へ書く。書き方は `/Users/masafumi/Documents/Obsidian Vault/共通メモ.md`（共通）と同 vault の `SeeKPOP/置き方.md`（SeeKPOP だけの決まり）。Linear にはパスだけ残す。
 
 データの鮮度は AI が YouTube 候補を抽出し、公式かどうかは人が根拠 URL を開いて判定する。抽出前の対象確認前に取らない。`data/raw/` のドラフトは git に入れない。人が承認するまで `official` を true にせず、DB にも入れない。承認した瞬間に DB へ入れる（`display=false`。公開検索には出ない）。Linear の Done は公式判定の代用にしない。サイトに出すのは表示切替。コードのデプロイは人が「公開して」と言うまでしない。出すのは `main` の先端だけ。作業ブランチからは出さない。

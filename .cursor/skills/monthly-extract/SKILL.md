@@ -7,7 +7,7 @@ description: Extracts YouTube dance-challenge candidates into a local JSON draft
 
 確認済み公式チャンネル（`groups.youtube_channel_id`）の中だけ、公開日が直近1ヶ月のショート（60秒以内）を YouTube から集め、手元 JSON に書いて止まる。過去分と長尺（MV・ダンスプラクティスなど）は取らない。過去ドラフトで却下・承認した youtubeId と、すでに DB にある youtubeId は再抽出しない。タイトルが vlog / concert / teasing などチャレンジ以外に見えるものは取らない。challenge / 챌린ジ はヒントで、確定は人がする。公式チャンネル未保存のグループは取らない。公式判定も DB 投入も公開もしない。依頼に Linear の課題 ID があるときは開始時に読む。
 
-停止点では Linear を `In Review` にし、チャットに結論だけ書く。Obsidian 報告は1日の終わりに、許可を取ってからまとめて書く。
+停止点では Linear を `In Review` にし、チャットに結論だけ書く。Obsidian 報告は作業が終わったら、許可を取らずにすぐ書く（書き方は共通メモ）。
 
 ## 停止点（省略しない）
 
@@ -31,5 +31,5 @@ npm run extract:candidates -- --issue MAS-n --group グループ名 --date YYYY-
 候補は `data/raw/YYYY-MM-DD/candidate-drafts.json`。git に入れない。DB に入れない。JSON 全文はチャットに貼らない。
 
 4. 件数と JSON の場所を Linear 課題に書く。
-5. チャットに件数と JSON の場所を報告する。Obsidian にはこの時点では書かない。
+5. チャットに件数と JSON の場所を報告する。Obsidian にも件数と JSON の場所を書く。
 6. 判定は人が `npm run dev` の `/admin` 「候補一覧」で行う。エージェントはここで止まってよい。
