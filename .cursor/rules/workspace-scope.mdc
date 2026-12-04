@@ -1,5 +1,5 @@
 ---
-description: 作業許可は求めない。完了時はチャットで報告。Obsidian は1日の終わりに許可を取ってから書く。ファイル操作はこのリポジトリ配下のみ。
+description: 作業許可は求めない。完了時はチャットで報告。Obsidian の報告は作業ごとにすぐ書く。ファイル操作はこのリポジトリ配下のみ。
 alwaysApply: true
 ---
 
@@ -7,6 +7,6 @@ alwaysApply: true
 
 - このリポジトリ（`/Users/masafumi/dev/kpop-dancechallenge-finder`）内の作業は、途中確認や許可を求めずに進める。
 - タスクが完了したら、人が「報告して」と言わなくてもチャットで報告する。結論、変更内容、次の一手。
-- ファイルの作成・編集・削除は、このリポジトリ配下に限る。Obsidian やホームディレクトリなど、他パスへは書き込まない。
-- Obsidian 報告はタスクごとには書かない。人が「今日の終わり」「今日の報告」などと言ったときに、書くファイルのパスと要約を出して許可を求める。OK が出るまで書かない。
+- ファイルの作成・編集・削除は、このリポジトリ配下に限る。ホームディレクトリなど他のパスへは書き込まない。例外は Obsidian の報告（`/Users/masafumi/Documents/Obsidian Vault/SeeKPOP/報告/`）だけ。
+- Obsidian 報告は作業が終わるたびに、許可を取らずにすぐ書く。書き方は `/Users/masafumi/Documents/Obsidian Vault/共通メモ.md` に従う。
 - Linear / GitHub はローカルディレクトリではない。既存の課題コメント・PR 作成は続けてよい。`main` へのマージはしない。

@@ -3,13 +3,13 @@
 このファイルと `.cursor/` は git 管理。課題の正本は Linear の [運用ルール](https://linear.app/masafumi/document/運用ルール-61dcac6eef12)。
 Linear プロジェクト: [SeeKPOP](https://linear.app/masafumi/project/seekpop-d3444f6bdcd0)
 
-人が再指示しなくても、下の git / チャット報告 / 公開は毎回やる。Obsidian 報告は1日の終わりに、許可を取ってからまとめて書く。
+人が再指示しなくても、下の git / チャット報告 / 公開は毎回やる。Obsidian 報告は作業が終わるたびにすぐ書く（許可は不要）。
 
 ## 正本
 
 - 課題と運用手順 → Linear
 - 仕様とコード、エージェント手順（このファイルと `.cursor/`） → git
-- 作業ログ → チャット（タスクごと）と Obsidian `SeeKPOP/報告/`（1日の終わり。書く前に許可）
+- 作業ログ → チャット（タスクごと）と Obsidian `SeeKPOP/報告/`（作業が終わるたび）
 
 ## git
 
@@ -33,16 +33,12 @@ Linear プロジェクト: [SeeKPOP](https://linear.app/masafumi/project/seekpop
 - 月次抽出 — JSON を手元に書いて件数を課題に出したとき
 - 公式判定 — 人が判定し、承認分の DB 反映まで終わったとき
 
-### Obsidian（1日の終わり）
+### Obsidian（作業が終わるたび）
 
 パス: `/Users/masafumi/Documents/Obsidian Vault/SeeKPOP/報告/【MAS-n】種類-日付.md`  
-書き方の正本: `/Users/masafumi/Documents/Obsidian Vault/SeeKPOP/置き方.md`
+書き方・書くタイミングの正本: `/Users/masafumi/Documents/Obsidian Vault/共通メモ.md`（全プロジェクト共通）と `/Users/masafumi/Documents/Obsidian Vault/SeeKPOP/置き方.md`（SeeKPOP だけの決まり）
 
-タスク完了のたびに書かない。人が「今日の終わり」「今日の報告」などと言ったときに、その日分のパスと要約を出して許可を求める。OK が出るまで Obsidian へは書き込まない。
-
-書いたら Linear 課題にはパスだけコメントする。本文は載せない。Slack には送らない。
-
-ファイル名がタイトル。本文は `Linear: [MAS-n](url)` から始め、先頭に `#` の題は置かない。
+作業が終わったら、許可を取らずにすぐ書く。書いたらチャットにパスを伝え、Linear 課題にはパスだけコメントする。ファイル名や本文の書き方は共通メモに従う。
 
 ## データの鮮度
 
